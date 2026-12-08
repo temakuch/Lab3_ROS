@@ -1,0 +1,5 @@
+﻿ros2_lab3_ws/build/
+ros2_lab3_ws/install/
+ros2_lab3_ws/log/
+__pycache__/
+*.pyc
